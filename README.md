@@ -27,3 +27,6 @@ Si aggiorna da solo ogni volta che lo apri, quindi serve internet anche per gioc
 
 ## Disinstallare
 Cancella la cartella `%LOCALAPPDATA%\Programs\The Italian Party` e i collegamenti sul desktop e nel menu Start. Per togliere anche profilo e impostazioni, cancella `%APPDATA%\Godot\app_userdata\The Italian Party`.
+
+## Licenze
+Motore e caratteri di terzi: [LICENZE.txt](LICENZE.txt).
